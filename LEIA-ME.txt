@@ -1,0 +1,9 @@
+FINORA 1.0
+1. Extraia o ZIP. Crie um repositorio no GitHub chamado finora.
+2. Envie index.html, manifest.json, sw.js, icon.png e icon-512.png para a raiz.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abra o endereco publicado no Safari do iPhone, Compartilhar > Adicionar a Tela de Inicio.
+5. Cadastre uma conta e depois registre receitas, despesas e compras. A data de compra parcelada representa o primeiro vencimento.
+6. Em Relatorios, escolha o mes e Compartilhar PDF ou CSV. Escolha o aplicativo de email se disponivel; caso contrario salve o arquivo e anexe manualmente.
+7. Exporte backups periodicos nas configuracoes. Os dados ficam no armazenamento local do navegador; podem ser apagados pelo sistema ou pelo usuario. Backup JSON nao criptografado. Nunca envie backups ou relatorios ao repositorio.
+Versao inicial: sem sincronizacao, sem login, sem integracao bancaria. Cartoes acompanhados por parcelas individuais, sem fechamento automatico de faturas. Teste no aparelho antes de usar dados reais.
